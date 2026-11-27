@@ -2,6 +2,15 @@
   {
     "etiqueta": "Visto recientemente",
     "fuente": "Letterboxd",
+    "titulo": "Magnolia",
+    "subtitulo": "1999 · visto el 27 de noviembre",
+    "restante": "★★★½",
+    "poster": "https://a.ltrbxd.com/resized/film-poster/5/1/7/2/8/51728-magnolia-0-600-0-900-crop.jpg?v=178b5e5c17",
+    "color": "hsl(88, 55%, 30%)"
+  },
+  {
+    "etiqueta": "Visto recientemente",
+    "fuente": "Letterboxd",
     "titulo": "The Hunger Games: Sunrise on the Reaping",
     "subtitulo": "2026 · visto el 19 de noviembre",
     "restante": "★★½",
@@ -61,14 +70,5 @@
     "restante": "★★★★",
     "poster": "https://a.ltrbxd.com/resized/film-poster/5/1/8/4/6/51846-dead-poets-society-0-600-0-900-crop.jpg?v=9273e8acf7",
     "color": "hsl(9, 55%, 30%)"
-  },
-  {
-    "etiqueta": "Visto recientemente",
-    "fuente": "Letterboxd",
-    "titulo": "The Devil Wears Prada 2",
-    "subtitulo": "2026 · visto el 2 de agosto",
-    "restante": "★★★",
-    "poster": "https://a.ltrbxd.com/resized/film-poster/1/1/9/5/5/8/6/1195586-the-devil-wears-prada-2-0-600-0-900-crop.jpg?v=0d955add69",
-    "color": "hsl(259, 55%, 30%)"
   }
 ]
