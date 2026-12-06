@@ -2,6 +2,15 @@
   {
     "etiqueta": "Visto recientemente",
     "fuente": "Letterboxd",
+    "titulo": "Pulp Fiction",
+    "subtitulo": "1994 · visto el 6 de diciembre",
+    "restante": "★★★★",
+    "poster": "https://a.ltrbxd.com/resized/film-poster/5/1/4/4/4/51444-pulp-fiction-0-600-0-900-crop.jpg?v=dee19a8077",
+    "color": "hsl(325, 55%, 30%)"
+  },
+  {
+    "etiqueta": "Visto recientemente",
+    "fuente": "Letterboxd",
     "titulo": "Magnolia",
     "subtitulo": "1999 · visto el 27 de noviembre",
     "restante": "★★★½",
@@ -61,14 +70,5 @@
     "restante": "★★★",
     "poster": "https://a.ltrbxd.com/resized/film-poster/6/1/1/2/8/8/611288-project-hail-mary-0-600-0-900-crop.jpg?v=ac31b6ec03",
     "color": "hsl(352, 55%, 30%)"
-  },
-  {
-    "etiqueta": "Visto recientemente",
-    "fuente": "Letterboxd",
-    "titulo": "Dead Poets Society",
-    "subtitulo": "1989 · visto el 4 de septiembre",
-    "restante": "★★★★",
-    "poster": "https://a.ltrbxd.com/resized/film-poster/5/1/8/4/6/51846-dead-poets-society-0-600-0-900-crop.jpg?v=9273e8acf7",
-    "color": "hsl(9, 55%, 30%)"
   }
 ]
