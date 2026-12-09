@@ -2,6 +2,15 @@
   {
     "etiqueta": "Visto recientemente",
     "fuente": "Letterboxd",
+    "titulo": "Mean Girls",
+    "subtitulo": "2004 · visto el 9 de diciembre · otra vez",
+    "restante": "★★½",
+    "poster": "https://a.ltrbxd.com/resized/film-poster/4/6/0/4/9/46049-mean-girls-0-600-0-900-crop.jpg?v=e6378abb7b",
+    "color": "hsl(180, 55%, 30%)"
+  },
+  {
+    "etiqueta": "Visto recientemente",
+    "fuente": "Letterboxd",
     "titulo": "Home Alone",
     "subtitulo": "1990 · visto el 8 de diciembre · otra vez",
     "restante": "★★★★",
@@ -61,14 +70,5 @@
     "restante": "★★★½",
     "poster": "https://a.ltrbxd.com/resized/sm/upload/43/5h/8q/cg/vgtJwl5rmPyq0JQPNWd4NXbkGmd-0-600-0-900-crop.jpg?v=9e0fc85c24",
     "color": "hsl(348, 55%, 30%)"
-  },
-  {
-    "etiqueta": "Visto recientemente",
-    "fuente": "Letterboxd",
-    "titulo": "La La Land",
-    "subtitulo": "2016 · visto el 21 de diciembre de 2023 · otra vez",
-    "restante": "★★★★★",
-    "poster": "https://a.ltrbxd.com/resized/film-poster/2/4/0/3/4/4/240344-la-la-land-0-600-0-900-crop.jpg?v=053670ff84",
-    "color": "hsl(163, 55%, 30%)"
   }
 ]
