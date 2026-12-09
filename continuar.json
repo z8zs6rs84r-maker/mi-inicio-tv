@@ -2,6 +2,15 @@
   {
     "etiqueta": "Visto recientemente",
     "fuente": "Letterboxd",
+    "titulo": "Home Alone",
+    "subtitulo": "1990 · visto el 8 de diciembre · otra vez",
+    "restante": "★★★★",
+    "poster": "https://a.ltrbxd.com/resized/sm/upload/e6/mn/oi/ky/8IWPBT1rkAaI8Kpk5V3WfQRklJ7-0-600-0-900-crop.jpg?v=cb22d36a0e",
+    "color": "hsl(290, 55%, 30%)"
+  },
+  {
+    "etiqueta": "Visto recientemente",
+    "fuente": "Letterboxd",
     "titulo": "Pulp Fiction",
     "subtitulo": "1994 · visto el 6 de diciembre",
     "restante": "★★★★",
@@ -61,14 +70,5 @@
     "restante": "★★★★★",
     "poster": "https://a.ltrbxd.com/resized/film-poster/2/4/0/3/4/4/240344-la-la-land-0-600-0-900-crop.jpg?v=053670ff84",
     "color": "hsl(163, 55%, 30%)"
-  },
-  {
-    "etiqueta": "Visto recientemente",
-    "fuente": "Letterboxd",
-    "titulo": "Project Hail Mary",
-    "subtitulo": "2026 · visto el 12 de septiembre",
-    "restante": "★★★",
-    "poster": "https://a.ltrbxd.com/resized/film-poster/6/1/1/2/8/8/611288-project-hail-mary-0-600-0-900-crop.jpg?v=ac31b6ec03",
-    "color": "hsl(352, 55%, 30%)"
   }
 ]
